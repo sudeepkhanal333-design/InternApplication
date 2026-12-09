@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Brand -->
+    <color name="brand_primary">#FF4F46E5</color>
+    <color name="brand_primary_dark">#FF4338CA</color>
+    <color name="brand_secondary">#FF0D9488</color>
+
+    <!-- Surfaces & text -->
+    <color name="screen_bg">#FFF5F6FB</color>
+    <color name="card_bg">#FFFFFFFF</color>
+    <color name="text_dark">#FF111827</color>
+    <color name="text_muted">#FF6B7280</color>
+    <color name="divider">#FFE5E7EB</color>
+
+    <!-- Components -->
+    <color name="badge_bg">#FFEEF2FF</color>
+    <color name="avatar_bg">#FFE0E7FF</color>
+    <color name="accent_default">#FF4F46E5</color>
+    <color name="success">#FF059669</color>
+    <color name="danger">#FFDC2626</color>
+    <color name="search_bg">#FFFFFFFF</color>
+</resources>
